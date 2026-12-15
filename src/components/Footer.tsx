@@ -92,9 +92,17 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Bottom bar: policy links and copyright, identical on every page. */}
+        {/* Business identity block: Meta reads this. Keep the wording identical on every page. */}
         <div className="border-t border-white/10 py-8 text-[13px] leading-relaxed text-white/55">
-          <p className="flex flex-wrap gap-x-2 gap-y-1">
+          <p>
+            <strong className="font-semibold text-white">{site.registeredName}</strong> - Business Reg. No.{" "}
+            {site.registrationNumber}
+          </p>
+          <p>{fullAddress}</p>
+          <p>
+            Phone / WhatsApp: {site.phoneIntl} · Email: {site.email}
+          </p>
+          <p className="mt-3 flex flex-wrap gap-x-2 gap-y-1">
             {legalNav.map((n) => (
               <span key={n.href}>
                 <Link href={n.href} className="underline-offset-4 hover:text-brand-400 hover:underline">
@@ -107,7 +115,12 @@ export function Footer() {
               Facebook
             </a>
           </p>
-          <p className="mt-3">© 2026 Giftery. All rights reserved.</p>
+          <p className="mt-3 flex flex-wrap justify-between gap-x-6 gap-y-1">
+            <span>© 2026 Giftery. All rights reserved.</span>
+            <span>
+              Developed by <span className="font-semibold text-white/80">G Labs IT Solutions</span>
+            </span>
+          </p>
         </div>
       </div>
     </footer>

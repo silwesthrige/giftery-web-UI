@@ -11,7 +11,7 @@ import { site } from "@/config/site";
 export const metadata: Metadata = {
   title: "About Giftery",
   description:
-    "Giftery is a Sri Lankan gifting brand based in Malabe, Colombo, making branded pouches, bags and gift items for corporate events, staff appreciation and client gifts.",
+    "Giftery is a Sri Lankan gifting brand based in Badulla, making branded pouches, bags and gift items for corporate events, staff appreciation and client gifts.",
   alternates: { canonical: "/about" },
 };
 
@@ -32,7 +32,7 @@ export default function AboutPage() {
             About <em className="text-gradient font-normal">Giftery</em>
           </>
         }
-        intro="Giftery is a Sri Lankan gifting brand based in Malabe, Colombo. We help businesses and individuals turn everyday gifts into lasting impressions, with branded pouches, bags and gift items made for corporate events, staff appreciation, client gifts and special occasions."
+        intro="Giftery is a Sri Lankan gifting brand based in Badulla. We help businesses and individuals turn everyday gifts into lasting impressions, with branded pouches, bags and gift items made for corporate events, staff appreciation, client gifts and special occasions."
         image="/images/pouch-grey-printed.jpg"
         imageAlt="A printed corporate pouch in front of a full batch of orders"
       />

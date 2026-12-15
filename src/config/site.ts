@@ -1,22 +1,21 @@
 /**
  * Single source of truth for every business detail on the site.
- * Meta compares these with your verification documents, so fill in the
- * [bracketed] placeholders exactly as they appear on the registration certificate.
+ * Meta compares these with your verification documents, so keep them
+ * exactly as they appear on the business registration certificate.
  */
 export const site = {
   name: "Giftery",
-  registeredName: "[Registered business name]",
-  registrationNumber: "[Business registration number]",
+  registeredName: "Giftery",
+  registrationNumber: "U/BADU/2374",
   tagline: "Branding made memorable.",
   description: "Sri Lanka's premier corporate gifting partner",
   category: "Gift shop / corporate gifts",
   url: "https://giftery.lk",
 
   address: {
-    street: "NO 11, Selna Residence, Lake Road",
-    locality: "Malabe",
-    region: "Colombo",
-    postalCode: "10115",
+    street: "NO 39, Polkotuwa",
+    locality: "Hambawela",
+    region: "Badulla",
     country: "Sri Lanka",
     countryCode: "LK",
   },
@@ -30,7 +29,6 @@ export const site = {
   facebookLabel: "facebook.com/Giftery9.lk",
 
   hours: "Online orders accepted 24/7.",
-  callHours: "[Business hours for calls.]",
   payment: "Cash on delivery, island-wide",
 
   stats: [
@@ -40,7 +38,7 @@ export const site = {
   ],
 } as const;
 
-export const fullAddress = `${site.address.street}, ${site.address.locality}, ${site.address.region} ${site.address.postalCode}, ${site.address.country}`;
+export const fullAddress = `${site.address.street}, ${site.address.locality}, ${site.address.region}, ${site.address.country}`;
 
 export function whatsappLink(message?: string) {
   const base = `https://wa.me/${site.whatsappNumber}`;

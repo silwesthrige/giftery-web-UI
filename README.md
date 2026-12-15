@@ -12,8 +12,8 @@ npm run build    # static site in ./out
 
 ## Before going live (Meta checklist)
 
-1. Fill every `[bracketed]` placeholder in `src/config/site.ts`
-   (registered business name, registration number, call hours).
+1. Check the business details in `src/config/site.ts` (name, registration number, address)
+   match the registration certificate exactly.
    The footer, contact page, privacy policy and JSON-LD all read from this one file.
 2. Remaining placeholders in page copy:
    - `src/app/terms/page.tsx`: `[Add bank transfer or other methods if offered.]`

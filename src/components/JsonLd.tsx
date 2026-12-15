@@ -19,7 +19,6 @@ export function LocalBusinessJsonLd() {
       streetAddress: site.address.street,
       addressLocality: site.address.locality,
       addressRegion: site.address.region,
-      postalCode: site.address.postalCode,
       addressCountry: site.address.countryCode,
     },
     areaServed: { "@type": "Country", name: "Sri Lanka" },

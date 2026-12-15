@@ -9,7 +9,7 @@ import { fullAddress, site, whatsappLink } from "@/config/site";
 export const metadata: Metadata = {
   title: "Contact us",
   description:
-    "Contact Giftery for orders, quotations and delivery questions. Phone and WhatsApp +94 76 553 7184, email support@giftery.lk, Malabe, Colombo 10115, Sri Lanka.",
+    "Contact Giftery for orders, quotations and delivery questions. Phone and WhatsApp +94 76 553 7184, email support@giftery.lk, NO 39, Polkotuwa, Hambawela, Badulla, Sri Lanka.",
   alternates: { canonical: "/contact" },
 };
 
@@ -19,7 +19,7 @@ export default function ContactPage() {
     { icon: WhatsAppIcon, label: "WhatsApp", value: site.phoneIntl, href: whatsappLink(), external: true },
     { icon: Mail, label: "Email", value: site.email, href: `mailto:${site.email}` },
     { icon: MapPin, label: "Address", value: fullAddress },
-    { icon: Clock, label: "Hours", value: `${site.hours} ${site.callHours}` },
+    { icon: Clock, label: "Hours", value: site.hours },
     { icon: FacebookIcon, label: "Facebook", value: site.facebookLabel, href: site.facebook, external: true },
   ];
 
@@ -79,8 +79,8 @@ export default function ContactPage() {
         <Reveal delay={0.1}>
           <div className="card mt-6 overflow-hidden p-2.5">
             <iframe
-              title="Giftery location map, Malabe, Colombo"
-              src="https://www.google.com/maps?q=Lake+Road,+Malabe,+Sri+Lanka&output=embed"
+              title="Giftery location map, Hambawela, Badulla"
+              src="https://www.google.com/maps?q=Polkotuwa,+Hambawela,+Badulla,+Sri+Lanka&output=embed"
               className="h-[420px] w-full rounded-[1.4rem] grayscale-[35%]"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

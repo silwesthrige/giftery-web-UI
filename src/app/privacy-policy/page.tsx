@@ -13,8 +13,7 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalLayout title="Privacy Policy" updated="15 December 2026" current="/privacy-policy">
       <p>
-        This Privacy Policy explains how Giftery (&quot;Giftery&quot;, &quot;we&quot;, &quot;us&quot;), operated by{" "}
-        {site.registeredName}, {fullAddress}, collects, uses and protects your personal information when you visit
+        This Privacy Policy explains how Giftery (&quot;we&quot;, &quot;us&quot;), {fullAddress}, collects, uses and protects your personal information when you visit
         giftery.lk, contact us, or place an order through our website, WhatsApp, Facebook, Instagram, phone or SMS.
       </p>
 
@@ -135,7 +134,7 @@ export default function PrivacyPolicyPage() {
 
       <h2 id="contact">11. Contact us</h2>
       <p>
-        <strong>Giftery</strong> - {site.registeredName}
+        <strong>Giftery</strong>
         <br />
         {fullAddress}
         <br />
