@@ -92,17 +92,9 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Business identity block: Meta reads this. Keep the wording identical on every page. */}
+        {/* Bottom bar: policy links and copyright, identical on every page. */}
         <div className="border-t border-white/10 py-8 text-[13px] leading-relaxed text-white/55">
-          <p>
-            <strong className="font-semibold text-white">{site.name}</strong> - {site.registeredName}, Reg. No.{" "}
-            {site.registrationNumber}
-          </p>
-          <p>{fullAddress}</p>
-          <p>
-            Phone / WhatsApp: {site.phoneIntl} · Email: {site.email}
-          </p>
-          <p className="mt-3 flex flex-wrap gap-x-2 gap-y-1">
+          <p className="flex flex-wrap gap-x-2 gap-y-1">
             {legalNav.map((n) => (
               <span key={n.href}>
                 <Link href={n.href} className="underline-offset-4 hover:text-brand-400 hover:underline">
