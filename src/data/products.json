@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "makeup-pouch",
+    "name": "Makeup Pouch",
+    "description": "Our best seller. A soft leather-look makeup and corporate pouch with a sturdy zip and carry handle, ready for your logo.",
+    "image": "/images/pouch-blush-plain.jpg",
+    "alt": "Blush pink leather-look makeup pouch with zip and handle",
+    "category": "Pouches",
+    "badge": "Best seller",
+    "price": null
+  },
+  {
+    "slug": "branded-corporate-pouch",
+    "name": "Branded Corporate Pouch",
+    "description": "Full-colour logo and tagline printed on our makeup pouch. A promotional gift people actually keep and use.",
+    "image": "/images/pouch-blush-branded.jpg",
+    "alt": "Blush pink pouch printed with a full-colour brand logo and tagline",
+    "category": "Corporate gifts",
+    "badge": "Custom print",
+    "price": null
+  },
+  {
+    "slug": "two-tone-printed-pouch",
+    "name": "Two-Tone Printed Pouch",
+    "description": "Grey pouch with a contrast zip and handle, finished with a bright multi-colour logo print.",
+    "image": "/images/pouch-grey-printed.jpg",
+    "alt": "Grey pouch with navy zip and handle, printed with a blue company logo",
+    "category": "Corporate gifts",
+    "badge": "Custom print",
+    "price": null
+  },
+  {
+    "slug": "embossed-leather-look-pouch",
+    "name": "Embossed Leather-Look Pouch",
+    "description": "A premium navy pouch with your logo embossed into the surface. Subtle, elegant and made for bulk orders.",
+    "image": "/images/pouch-navy-embossed-bulk.jpg",
+    "alt": "Rows of navy pouches with an embossed logo, one held up in hand",
+    "category": "Corporate gifts",
+    "badge": "Premium",
+    "price": null
+  },
+  {
+    "slug": "statement-colour-pouch",
+    "name": "Statement Colour Pouch",
+    "description": "Bold red pouch with a crisp white logo print. Ideal for universities, schools and events.",
+    "image": "/images/pouch-red-branded.jpg",
+    "alt": "Red pouch printed with a white university logo, held in hand",
+    "category": "Pouches",
+    "badge": "Events",
+    "price": null
+  }
+]
