@@ -32,23 +32,43 @@ export function BeforeAfter({
       ref={ref}
       className="relative aspect-square w-full cursor-ew-resize touch-none overflow-hidden rounded-[2rem] bg-sand select-none"
       onPointerDown={(e) => {
+        // Stop the browser from starting its own image drag (the "ghost copy" of the photo).
+        e.preventDefault();
         dragging.current = true;
-        (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
+        e.currentTarget.setPointerCapture(e.pointerId);
         update(e.clientX);
       }}
       onPointerMove={(e) => dragging.current && update(e.clientX)}
-      onPointerUp={() => (dragging.current = false)}
+      onPointerUp={(e) => {
+        dragging.current = false;
+        if (e.currentTarget.hasPointerCapture(e.pointerId)) e.currentTarget.releasePointerCapture(e.pointerId);
+      }}
       onPointerCancel={() => (dragging.current = false)}
+      onDragStart={(e) => e.preventDefault()}
     >
-      <Image src={after} alt={afterAlt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
-      <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
-        <Image src={before} alt={beforeAlt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+      <Image
+        src={after}
+        alt={afterAlt}
+        fill
+        draggable={false}
+        sizes="(min-width: 1024px) 50vw, 100vw"
+        className="pointer-events-none object-cover"
+      />
+      <div className="pointer-events-none absolute inset-0" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
+        <Image
+          src={before}
+          alt={beforeAlt}
+          fill
+          draggable={false}
+          sizes="(min-width: 1024px) 50vw, 100vw"
+          className="object-cover"
+        />
       </div>
 
-      <span className="absolute top-5 left-5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-ink uppercase shadow backdrop-blur">
+      <span className="pointer-events-none absolute top-5 left-5 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-ink uppercase shadow backdrop-blur">
         Plain
       </span>
-      <span className="absolute top-5 right-5 rounded-full bg-brand-500 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-white uppercase shadow">
+      <span className="pointer-events-none absolute top-5 right-5 rounded-full bg-brand-500 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-white uppercase shadow">
         Your logo
       </span>
 
